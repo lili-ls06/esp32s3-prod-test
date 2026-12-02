@@ -1,0 +1,22 @@
+# ESP-IDF 构建产物
+build/
+**/build/
+sdkconfig.old
+*.o
+*.obj
+
+# 组件管理器自动恢复的依赖
+managed_components/
+**/managed_components/
+
+# 体积过大的第三方组件，不入库（见 README）
+apps/prod_test/components/LVGL/
+
+# IDE
+.vscode/
+**/.vscode/
+
+# 系统文件
+Thumbs.db
+.DS_Store
+desktop.ini
